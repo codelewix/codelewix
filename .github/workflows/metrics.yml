@@ -1,12 +1,9 @@
 name: Profile metrics
 
+# Profile metric graphics are disabled until their accuracy is reviewed.
+# Kept for optional manual runs; no automatic overwrites of generated data.
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "17 4 * * *"
-  push:
-    branches:
-      - main
 
 permissions:
   contents: write
